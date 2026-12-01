@@ -4,6 +4,7 @@
 ![Android 12+](https://img.shields.io/badge/Android-12%2B-3DDC84?logo=android&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-Compose-7F52FF?logo=kotlin&logoColor=white)
 ![No internet permission](https://img.shields.io/badge/network-none-success)
+[![Release](https://img.shields.io/github/v/release/debz-g/Exercise-Timer)](https://github.com/debz-g/Exercise-Timer/releases/latest)
 [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
 
 A small Android app for one job: beep every few seconds so you keep moving, and remind you once a day to
@@ -44,6 +45,11 @@ timer runs, and "time to exercise" once a day.
   <img src="docs/screenshots/running.png" width="260" alt="A running session: countdown ring, round number and the sleep timer">
   <img src="docs/screenshots/reminder.png" width="260" alt="Reminder tab: daily reminder switch and time">
 </p>
+
+## Download
+
+Grab the latest APK from [Releases](https://github.com/debz-g/Exercise-Timer/releases/latest) and open it on an
+Android 12+ phone. It isn't on the Play Store.
 
 ## Build and run
 
